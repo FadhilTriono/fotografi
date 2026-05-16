@@ -1,0 +1,204 @@
+.warna1{
+    background-color: #2E236C ;
+}
+
+.warna2{
+    background-color: #433D8B;
+}    
+
+.warna3{
+    background-color: #17153B;
+}
+
+.warna4{
+    background-color: #C8ACD6;
+}
+
+.banner{
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../image/Banner1.png');
+}
+
+.banner-produk{
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../image/Banner1.png');
+}
+
+.highlighted-kategori{
+    height: 250px;
+}
+
+.kategori-Steak{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../image/Steak1.jpg');
+    background-size: cover; 
+    background-position: center;
+}
+
+.kategori-Katsu{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../image/Katsu1.jpg');
+    background-size: cover; 
+    background-position: center;
+}
+
+.kategori-Mie{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../image/Mie1.jpg');
+    background-size: cover; 
+    background-position: center;
+}
+
+.no-decoration{
+    text-decoration: none;
+    color: white;
+}
+
+.no-decoration:hover{
+    color: #433D8B;
+}
+
+.text-harga{
+    font-size: 20px;
+}
+
+.image-box{
+    height: 250px;
+}
+
+.image-box img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.content-subscribe{
+    background-color: rgba(0,0,0,0.7);
+}
+
+.content-subscribe a {
+    color: whitesmoke;
+}
+
+.produk-terkait {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.navbar-nav .nav-link {
+    font-size: 1.2rem; /* Ukuran teks lebih besar */
+    padding: 0 20px; /* Menambahkan jarak antar item */
+}
+/* Container utama untuk produk detail */
+.produk-detail-container {
+    display: flex;
+    gap: 20px;
+    margin: 20px auto;
+    max-width: 1200px;
+}
+
+/* Gambar produk */
+.produk-gambar img {
+    width: 100%;
+    max-width: 400px; /* Ukuran maksimal gambar */
+    height: auto;
+    border-radius: 10px; /* Membuat sudut gambar melengkung */
+}
+
+/* Informasi produk */
+.produk-info {
+    flex: 1;
+}
+
+.produk-info h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.produk-harga {
+    font-size: 1.5rem;
+    color: #ff5722; /* Warna harga */
+}
+
+.produk-status {
+    font-size: 1rem;
+    color: #4caf50; /* Warna status ketersediaan */
+}
+
+.produk-deskripsi {
+    margin-top: 10px;
+    font-size: 1rem;
+}
+
+/* Tombol */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+.btn-primary {
+    background-color: #007bff;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+/* Produk terkait */
+.produk-terkait-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.produk-terkait-item {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    width: calc(25% - 20px); /* Empat item dalam satu baris */
+}
+
+.produk-terkait-item img {
+    width: 100%;
+    height: auto;
+}
+body {
+    background-color: #f8f9fa; /* Warna latar belakang abu muda */
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #343a40;
+}
+
+.table {
+    margin-top: 20px;
+}
+
+.table th {
+    text-transform: uppercase;
+}
+
+.alert {
+    font-size: 1.2rem;
+}
+
+.btn {
+    padding: 10px 20px;
+}
+
